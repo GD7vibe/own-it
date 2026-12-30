@@ -124,6 +124,11 @@ legend{font:800 26px/1 var(--display);text-transform:uppercase;letter-spacing:.0
 .two h3{font-size:28px}
 .two .blame h3{color:var(--stamp)}
 .two .own h3{color:var(--go)}
+.two .resp h3{color:var(--stamp)}
+.t-list .alt .box{border-style:dashed;color:var(--muted)}
+.t-list .alt b{color:var(--muted)}
+.exception{border-top:2px solid var(--ink)}
+.exception .prose p.big{max-width:24em}
 .two ul{margin:0;padding-left:1.1em;display:flex;flex-direction:column;gap:6px}
 
 /* ledger */
@@ -207,6 +212,7 @@ footer{border-top:2px solid var(--ink);padding-top:16px;font-size:14px;color:var
       <h1>If you are overweight, it's on you!</h1>
       <p class="lede">Greedy. Lazy. Unwise. Usually a mix of them. Not one of the three is somebody else's fault, and all three can be fixed starting today.</p>
       <p class="lede">This site tells you what to do and then leaves the decision with you. It will not nag, chase or push. It will tell you plainly that a lower weight and better health are within reach, if you take hold of the controls.</p>
+      <p class="note">One exception: if someone else controls what you eat, the weight is not yours to carry. <a href="#exception">Read the exception</a>.</p>
     </div>
     <aside class="ticket" aria-label="Weighing ticket">
       <div class="t-head mono"><span>Weighing ticket</span><span>No. 0001</span></div>
@@ -215,6 +221,7 @@ footer{border-top:2px solid var(--ink);padding-top:16px;font-size:14px;color:var
         <li><span class="box">X</span><b>Greedy</b><i>Eating more than you need</i></li>
         <li><span class="box">X</span><b>Lazy</b><i>Moving less than you could</i></li>
         <li><span class="box">X</span><b>Unwise</b><i>Not knowing, or ignoring, what works</i></li>
+        <li class="alt"><span class="box" aria-hidden="true"></span><b>Neglected</b><i>Someone else controls your plate. The one exception. <a href="#exception">Read this</a>.</i></li>
       </ul>
       <div class="t-foot"><span class="mono">Controlled by</span><span class="stamp">You</span></div>
     </aside>
@@ -320,7 +327,7 @@ footer{border-top:2px solid var(--ink);padding-top:16px;font-size:14px;color:var
       <p class="mono">The self-check</p>
       <div class="prose">
         <h2>Tick what is true. Be straight with yourself.</h2>
-        <p>Nobody is watching and nothing is saved. The point is to see which of the three is doing the most work.</p>
+        <p>Nobody is watching and nothing is saved. The point is to see which of the three is doing the most work. This check is for people who choose their own food. If someone else controls yours, go to <a href="#exception">the exception</a>.</p>
       </div>
     </div>
 
@@ -479,6 +486,42 @@ footer{border-top:2px solid var(--ink);padding-top:16px;font-size:14px;color:var
     </div>
   </section>
 
+  <section class="exception" id="exception">
+    <div class="row">
+      <p class="mono">The exception</p>
+      <div>
+        <div class="prose">
+          <h2>Not everyone holds their own plate.</h2>
+          <p>The three reasons assume you decide what you eat and how you move. Some people do not. A person with a severe learning disability or dementia who depends on a carer. A child. Someone in residential care. An adult whose food is controlled by a partner or a relative.</p>
+          <p>If the person who controls the food overfeeds them, or never moves them, or simply does not look after them, the weight is not their fault. They did not choose it and could not have chosen differently. Greedy, lazy and unwise do not describe them.</p>
+          <p class="big">If you control someone else's plate, it's on you.</p>
+        </div>
+        <div class="two">
+          <div>
+            <h3>If someone else controls your food</h3>
+            <ul>
+              <li>This is not your fault.</li>
+              <li>Talk to your GP and ask for a referral to a dietitian.</li>
+              <li>Tell someone you trust who does not control your food.</li>
+              <li>If you are an adult being neglected or overfed, your local council's adult safeguarding team can act. If you are a child, tell a teacher, your GP or the NSPCC.</li>
+            </ul>
+          </div>
+          <div class="resp">
+            <h3>If you look after someone</h3>
+            <ul>
+              <li>You are a parent, a carer or care staff. Their weight is your responsibility.</li>
+              <li>Weigh them regularly and write it down.</li>
+              <li>Control the portions and the drinks, and keep the snacks out of reach.</li>
+              <li>Move them every day, in whatever way they can manage.</li>
+              <li>Ask their GP for a dietitian if the numbers do not come down.</li>
+            </ul>
+          </div>
+        </div>
+        <p class="note">Concerned that someone is being overfed or neglected? Raise it with their GP or with your local council's safeguarding team. For a child, contact children's services or the NSPCC.</p>
+      </div>
+    </div>
+  </section>
+
   <section>
     <div class="row">
       <p class="mono">What this service does</p>
@@ -504,7 +547,7 @@ footer{border-top:2px solid var(--ink);padding-top:16px;font-size:14px;color:var
             </ul>
           </div>
         </div>
-        <p class="final">It is all in your control. Whether you use it is up to you.</p>
+        <p class="final">If the plate is yours, it is all in your control. Whether you use it is up to you.</p>
       </div>
     </div>
   </section>
